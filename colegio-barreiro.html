@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta para el Colegio Barreiro · Kulmen Visuals</title>
+<meta name="description" content="Drone tour para el Colegio Barreiro de Vigo, por Kulmen Visuals.">
+<link rel="icon" href="https://kulmenvisuals.github.io/los-sauces/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --negro:#09090b;--carbon:#131316;--carbon-2:#18181b;
+  --ambar:#f59715;--ambar-claro:#f7ab3d;
+  --hueso:#fafafa;--niebla:#a1a1aa;--niebla-2:#8a8a93;
+  --linea:rgba(250,250,250,.08);--linea-fuerte:rgba(250,250,250,.16);
+  --r:18px;--ease:cubic-bezier(.16,1,.3,1);
+  --sans:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;--mono:'Space Mono',ui-monospace,Menlo,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--negro);color:var(--niebla);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--ambar);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+section{padding:96px 0;border-top:1px solid var(--linea)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ambar)}
+h1,h2,h3{color:var(--hueso);font-weight:600;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,76px)}
+h2{font-size:clamp(30px,4.2vw,48px);margin:14px 0 18px}
+h3{font-size:21px;line-height:1.25}
+em{font-style:italic;color:var(--ambar)}
+p.lead{font-size:clamp(17px,1.6vw,20px);max-width:660px;color:#c4c4cc}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .3s var(--ease),background .3s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--ambar);color:#120a00}
+.btn-primary:hover{background:var(--ambar-claro)}
+.btn-ghost{border:1px solid var(--linea-fuerte);color:var(--hueso)}
+.btn-ghost:hover{background:rgba(250,250,250,.06)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+
+/* topbar */
+.top{position:sticky;top:0;z-index:50;background:rgba(9,9,11,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--linea)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.top img{height:40px;width:auto}
+.top .btn{min-height:40px;padding:0 18px;font-size:14px;gap:0}
+
+/* hero */
+.hero{padding:96px 0 88px;border-top:none;background:radial-gradient(900px 420px at 85% 0%,rgba(245,151,21,.10),transparent 70%)}
+.hero .eyebrow{display:block;margin-bottom:22px}
+.hero p.lead{margin-top:26px}
+
+/* cards */
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:var(--carbon);border:1px solid var(--linea);border-radius:var(--r);padding:26px}
+.card .n{font-family:var(--mono);font-size:13px;color:var(--ambar);margin-bottom:12px}
+.card p{margin-top:8px;font-size:15.5px}
+.ok .n{color:#8fd19e}
+.list-title{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--niebla-2);margin:40px 0 14px}
+
+/* media */
+.video{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:#000;border:1px solid var(--linea)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video.vert{aspect-ratio:9/16;max-width:300px}
+.split{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center}
+.split.rev{grid-template-columns:1fr 1.35fr}
+.caption{font-size:14px;color:var(--niebla-2);margin-top:12px}
+
+/* piezas */
+.pieza{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px;align-items:center;padding:48px 0;border-top:1px solid var(--linea)}
+.pieza:first-of-type{border-top:none;padding-top:24px}
+.pieza .tag{font-family:var(--mono);font-size:12px;color:var(--ambar);letter-spacing:.12em;text-transform:uppercase}
+.pieza h3{font-size:clamp(24px,2.6vw,32px);margin:10px 0 12px}
+.fotos{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:420px}
+.fotos img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.fotos img:first-child{grid-row:span 2}
+
+/* precios */
+.plan{display:flex;flex-direction:column}
+.plan.rec{background:linear-gradient(180deg,rgba(245,151,21,.10),rgba(245,151,21,.02));border-color:rgba(245,151,21,.55)}
+.plan .badge{align-self:flex-start;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:var(--ambar);color:#120a00;padding:4px 10px;border-radius:999px;margin-bottom:14px}
+.plan .lbl{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--niebla-2);margin-bottom:14px}
+.plan ul{list-style:none;margin:18px 0 24px;display:flex;flex-direction:column;gap:9px}
+.plan li{padding-left:22px;position:relative;font-size:15.5px}
+.plan li::before{content:'';position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--ambar)}
+.plan .precio{margin-top:auto;border-top:1px solid var(--linea-fuerte);padding-top:16px;color:var(--hueso)}
+.plan .precio small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--niebla-2)}
+.plan .precio b{font-size:32px;font-weight:600;letter-spacing:-.02em}
+.plan .precio span{font-size:14px;color:var(--niebla)}
+.plan.extra{border-style:dashed}
+.nota{font-size:14px;color:var(--niebla-2);margin-top:20px;max-width:720px}
+
+/* compromisos */
+.stat{text-align:center;padding:30px 20px}
+.stat b{display:block;font-size:44px;line-height:1;color:var(--ambar);letter-spacing:-.02em;font-weight:600;white-space:nowrap}
+.stat span{display:block;margin-top:12px;font-size:15px}
+.timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:44px}
+.timeline div{border-top:3px solid var(--linea-fuerte);padding:16px 18px 0 0}
+.timeline div.on{border-top-color:var(--ambar)}
+.timeline b{color:var(--hueso);font-size:17px;display:block}
+.timeline span{font-size:14.5px}
+
+/* sobre mi */
+.me img{border-radius:var(--r);aspect-ratio:874/1000;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{font-size:13px;border:1px solid var(--linea-fuerte);border-radius:999px;padding:6px 12px;color:#c4c4cc}
+.clientes{margin-top:26px;font-size:14.5px;color:var(--niebla-2)}
+.clientes b{color:var(--hueso);font-weight:500}
+
+/* cierre */
+.cierre{text-align:center;background:radial-gradient(800px 360px at 50% 100%,rgba(245,151,21,.12),transparent 70%)}
+.cierre p.lead{margin:0 auto}
+.cierre .btns{justify-content:center}
+.contacto{margin-top:26px;font-size:15px}
+.contacto a{color:var(--hueso)}
+footer{border-top:1px solid var(--linea);padding:28px 0;font-size:13px;color:var(--niebla-2)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* revisión */
+.rev-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:44px 0 16px}
+.rev-head p{font-size:15px;color:var(--niebla-2)}
+.pill{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:6px 13px;border-radius:999px}
+.pill.ok{color:#8fd19e;background:rgba(143,209,158,.10);border:1px solid rgba(143,209,158,.28)}
+.pill.op{color:var(--ambar);background:rgba(245,151,21,.10);border:1px solid rgba(245,151,21,.35)}
+.fuertes{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--linea);border-radius:var(--r);background:var(--carbon);overflow:hidden}
+.fuertes li{display:flex;gap:14px;padding:22px 24px}
+.fuertes li+li{border-left:1px solid var(--linea)}
+.fuertes svg{flex:none;width:26px;height:26px;margin-top:1px}
+.fuertes b{display:block;color:var(--hueso);font-weight:600;font-size:17px;line-height:1.3}
+.fuertes span{display:block;font-size:14.5px;margin-top:4px}
+.puente{margin:64px 0 8px;padding-left:24px;border-left:3px solid var(--ambar);font-size:clamp(22px,2.8vw,34px);line-height:1.25;color:var(--hueso);font-weight:500;letter-spacing:-.01em;max-width:900px;text-wrap:balance}
+.opo{display:flex;flex-direction:column;background:var(--carbon);border:1px solid var(--linea);border-radius:var(--r);overflow:hidden;transition:border-color .3s var(--ease),transform .3s var(--ease)}
+.opo:hover{border-color:rgba(245,151,21,.45);transform:translateY(-3px)}
+.opo-body{padding:26px 26px 22px;flex:1}
+.opo-n{font-size:56px;font-weight:600;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(245,151,21,.75);letter-spacing:-.03em;margin-bottom:18px}
+.opo h3{font-size:22px}
+.opo .k{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--niebla-2);margin:16px 0 6px}
+.opo p{font-size:15.5px}
+.sol{display:block;text-decoration:none;padding:20px 26px 22px;background:rgba(245,151,21,.08);border-top:1px solid rgba(245,151,21,.25)}
+.sol .k{color:var(--ambar);margin:0 0 6px}
+.sol b{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;color:var(--hueso);font-weight:600;font-size:16px;line-height:1.35}
+.sol b i{font-style:normal;color:var(--ambar);transition:transform .3s var(--ease)}
+.sol:hover b i{transform:translateX(4px)}
+
+/* flujo */
+.top .btn{transition:opacity .35s var(--ease),transform .35s var(--ease)}
+.top.pre .btn{opacity:0;transform:translateY(-6px);pointer-events:none}
+.firma{margin-top:22px;font-size:15px;color:var(--niebla-2)}
+.firma b{color:var(--hueso);font-weight:500}
+.indice{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.indice a{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 12px;border:1px solid var(--linea-fuerte);border-radius:999px;text-decoration:none;color:var(--hueso);font-size:15px;transition:border-color .3s var(--ease),background .3s var(--ease)}
+.indice a:hover{border-color:rgba(245,151,21,.6);background:rgba(245,151,21,.06)}
+.indice span{font-family:var(--mono);font-size:11px;color:var(--ambar)}
+.lectura{margin-top:16px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--niebla-2)}
+.plazo{margin:22px auto 0;max-width:560px;font-size:15px;color:var(--niebla-2)}
+.plazo b{color:var(--hueso);font-weight:500}
+
+@media (max-width:900px){
+  section{padding:72px 0}
+  .g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .split,.split.rev,.pieza{grid-template-columns:1fr;gap:28px}
+  .timeline{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}
+  .fotos{height:320px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 20px}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .top .btn span.long{display:none}
+  .video.vert{max-width:240px;margin:0 auto}
+}
+
+/* drone tour */
+.ruta{list-style:none;display:grid;grid-template-columns:repeat(var(--n,6),minmax(0,1fr));margin-top:36px;counter-reset:r}
+.ruta li{position:relative;padding:30px 16px 0 0;color:var(--hueso);font-size:15.5px;font-weight:500;line-height:1.35;counter-increment:r}
+.ruta li::before{content:'';position:absolute;top:8px;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--ambar),rgba(245,151,21,.3))}
+.ruta li:last-child::before{right:auto;width:14px}
+.ruta li::after{content:'';position:absolute;top:2px;left:0;width:14px;height:14px;border-radius:50%;background:var(--negro);border:2px solid var(--ambar);box-sizing:border-box}
+.ruta li:last-child::after{background:var(--ambar)}
+.ruta li small{display:block;font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:.12em;color:var(--niebla-2);margin-bottom:4px}
+.ruta li small::before{content:counter(r,decimal-leading-zero)}
+.ruta-nota{font-size:14px;color:var(--niebla-2);margin-top:18px}
+.lista{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.lista li{padding-left:24px;position:relative;font-size:16px}
+.lista li::before{content:'';position:absolute;left:0;top:.66em;width:12px;height:2px;background:var(--ambar)}
+.lista b{color:var(--hueso);font-weight:500}
+.destacado{margin-top:22px;padding:18px 20px;border-radius:14px;background:rgba(245,151,21,.08);border:1px solid rgba(245,151,21,.3);font-size:15.5px}
+.destacado b{color:var(--hueso);font-weight:600}
+.plan-unico{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:34px}
+.plan .precio b.grande{font-size:44px}
+@media (max-width:900px){
+  .plan-unico{grid-template-columns:1fr}
+  .ruta{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}
+  .ruta li::before{right:0!important;width:auto!important}
+}
+@media (max-width:600px){
+  .ruta{grid-template-columns:1fr;row-gap:0}
+  .ruta li{padding:0 0 18px 30px}
+  .ruta li::before{top:6px;bottom:-6px;left:6px;right:auto!important;width:2px!important;height:auto;background:linear-gradient(180deg,var(--ambar),rgba(245,151,21,.3))}
+  .ruta li:last-child::before{display:none}
+  .ruta li::after{top:0}
+}
+@media (max-width:900px){
+  .fuertes{grid-template-columns:1fr}
+  .fuertes li+li{border-left:none;border-top:1px solid var(--linea)}
+  .grid.oportunidades{grid-template-columns:1fr}
+}
+
+</style>
+</head>
+<body>
+
+<header class="top pre">
+  <div class="wrap">
+    <img src="https://kulmenvisuals.github.io/los-sauces/logo-blanco.png" alt="Kulmen Visuals">
+    <a class="btn btn-primary" href="#llamada">Reservar<span class="long">&nbsp;una llamada</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Propuesta para el Colegio Barreiro · Vigo</span>
+    <h1>Que la visita empiece <em>antes de pedir cita.</em></h1>
+    <p class="lead">Un drone tour sin cortes por el Colegio Barreiro, para que las familias de Vigo y Baiona lo recorran desde casa y lleguen a la visita guiada con ganas de conocerlo.</p>
+    <p class="firma">Preparada por <b>Io Rodríguez</b> · Kulmen Visuals, Pontevedra</p>
+    <nav class="indice" aria-label="Diagnóstico">
+      <a href="#diagnostico"><span>01</span>Diagnóstico</a>
+      <a href="#drone-tour"><span>02</span>El drone tour</a>
+      <a href="#como-trabajo"><span>03</span>Cómo trabajo</a>
+      <a href="#quien"><span>04</span>Quién soy</a>
+      <a href="#inversion"><span>05</span>Inversión</a>
+    </nav>
+    <p class="lectura">Lectura de 2 minutos</p>
+  </div>
+</section>
+
+<section id="diagnostico">
+  <div class="wrap">
+    <span class="eyebrow">01 · Diagnóstico</span>
+    <h2>Una buena campaña, a la que le falta una pieza.</h2>
+    <p class="lead">Una mirada externa a su web y a sus redes, con los ojos de una familia que todavía no conoce el colegio.</p>
+    <div class="rev-head"><span class="pill ok">Lo que ya funciona</span><p>Una base sólida sobre la que construir.</p></div>
+    <ul class="fuertes">
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="rgba(143,209,158,.14)" stroke="#8fd19e" stroke-width="1.4"/><path d="M8 13.4l3.4 3.3L18.2 9.6" fill="none" stroke="#8fd19e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>La campaña ya está en marcha</b><span>«Abrimos nuestras puertas», con visitas guiadas individuales para cada familia.</span></div></li>
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="rgba(143,209,158,.14)" stroke="#8fd19e" stroke-width="1.4"/><path d="M8 13.4l3.4 3.3L18.2 9.6" fill="none" stroke="#8fd19e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Rodeados de naturaleza</b><span>Entorno natural, huerto escolar y una trayectoria educativa en Vigo desde 1958.</span></div></li>
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="rgba(143,209,158,.14)" stroke="#8fd19e" stroke-width="1.4"/><path d="M8 13.4l3.4 3.3L18.2 9.6" fill="none" stroke="#8fd19e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Familias de toda la zona</b><span>Transporte escolar desde Vigo centro y desde Baiona.</span></div></li>
+    </ul>
+    <p class="puente">La visita guiada convence a quien llama. <em>El reto es que llamen más familias.</em></p>
+    <div class="rev-head"><span class="pill op">Dos oportunidades</span><p>Las dos tienen respuesta en el drone tour.</p></div>
+    <div class="grid g2 oportunidades">
+      <article class="opo">
+        <div class="opo-body">
+          <div class="opo-n">01</div>
+          <h3>La visita solo llega a quien pide cita</h3>
+          <span class="k">Hoy</span>
+          <p>Una familia de Vigo centro o de Baiona no conoce el colegio hasta que se decide a llamar.</p>
+        </div>
+        <a class="sol" href="#drone-tour"><span class="k">La respuesta</span><b>La visita, primero en vídeo <i>→</i></b></a>
+      </article>
+      <article class="opo">
+        <div class="opo-body">
+          <div class="opo-n">02</div>
+          <h3>Las redes enseñan momentos, no el colegio</h3>
+          <span class="k">Hoy</span>
+          <p>Fotos del día a día y gráficos bien cuidados, pero ninguna pieza recorre el colegio entero.</p>
+        </div>
+        <a class="sol" href="#drone-tour"><span class="k">La respuesta</span><b>Un recorrido sin cortes, de la entrada al huerto <i>→</i></b></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="drone-tour">
+  <div class="wrap">
+    <span class="eyebrow">02 · El drone tour</span>
+    <h2>Un solo plano, de la entrada <em>al huerto.</em></h2>
+    <p class="lead">El dron entra por la puerta y recorre el colegio sin cortes, de Infantil a ESO, hasta salir al huerto y elevarse sobre el entorno natural. Con alumnos o con el colegio vacío, como prefieran. El mismo vídeo sirve para la web, las redes y la invitación a la visita guiada.</p>
+    <div class="split" style="margin-top:40px">
+      <div>
+        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/g0VknOhV5Y4?rel=0" title="Drone tour de O Lagar de Jesús, Padrón" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <p class="caption">Ejemplo: drone tour para O Lagar de Jesús (Padrón).</p>
+      </div>
+      <div>
+        <h3>Qué recibe el colegio</h3>
+        <ul class="lista">
+          <li><b>Drone tour horizontal</b> de 1:30 a 2 minutos, para la web y YouTube</li>
+          <li><b>Versión vertical</b> para Instagram y reels</li>
+          <li><b>Versión para enviar por WhatsApp</b> a las familias que piden información</li>
+        </ul>
+      </div>
+    </div>
+    <div class="list-title">El recorrido</div>
+    <ol class="ruta" style="--n:6">
+      <li><small></small>Entrada</li>
+      <li><small></small>Aulas de Infantil</li>
+      <li><small></small>Primaria y ESO</li>
+      <li><small></small>Comedor</li>
+      <li><small></small>Huerto escolar</li>
+      <li><small></small>Vista aérea del entorno</li>
+    </ol>
+    <p class="ruta-nota">Ruta orientativa: la cerramos juntos en la reunión, según lo que quieran destacar.</p>
+  </div>
+</section>
+
+<section id="como-trabajo">
+  <div class="wrap">
+    <span class="eyebrow">03 · Cómo trabajo</span>
+    <h2>Rápido, claro y sin alterar el colegio.</h2>
+    <div class="grid g4" style="margin-top:34px">
+      <div class="card stat"><b>24 h</b><span>para enviarle la propuesta cerrada tras la reunión</span></div>
+      <div class="card stat"><b>7 días</b><span>laborables desde el rodaje hasta la entrega</span></div>
+      <div class="card stat"><b>1</b><span>sola interlocutora, del guion a la entrega final</span></div>
+      <div class="card stat"><b>0</b><span>clases interrumpidas: el rodaje se adapta al horario del colegio</span></div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h3>Con alumnos o con el colegio vacío: ustedes eligen</h3>
+      <p>Con alumnos, el recorrido transmite la vida del colegio; vacío, pone el foco en los espacios. Si eligen grabar con alumnos, solo aparecen reconocibles quienes tengan autorización de imagen y el resto sale de espaldas o fuera de foco. Vuelo un dron FPV pequeño con las hélices protegidas, sin pasar por encima de grupos, y cada escena se pacta antes con el profesorado.</p>
+    </div>
+    <div class="timeline">
+      <div class="on"><b>Diciembre</b><span>Reunión y ruta cerrada</span></div>
+      <div class=""><b>Enero</b><span>Rodaje en el colegio</span></div>
+      <div class="on"><b>En 7 días</b><span>Entrega de las tres versiones</span></div>
+      <div class=""><b>Febrero y marzo</b><span>Web, redes y visitas guiadas</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="quien">
+  <div class="wrap split rev me">
+    <img src="https://kulmenvisuals.github.io/los-sauces/io.jpg" alt="Io Rodríguez">
+    <div>
+      <span class="eyebrow">04 · Quién soy</span>
+      <h2>Soy Io Rodríguez.</h2>
+      <p>Creadora audiovisual y piloto de drones en Pontevedra. Detrás de Kulmen Visuals estoy yo: preparo, grabo, vuelo y edito cada proyecto, así que hablará siempre con la misma persona, de la primera reunión a la entrega final.</p>
+      <p style="margin-top:14px">Trabajo con un objetivo concreto en cada pieza, y me tomo el tiempo de entender qué hace distinto a cada cliente antes de encender una cámara.</p>
+      <div class="chips"><span>Piloto certificada por AESA</span><span>Operadora registrada desde 2023</span><span>Seguro de responsabilidad civil</span><span>Grado en Multimedia</span></div>
+      <p class="clientes">Han confiado en Kulmen Visuals, entre otros: <b>Banca March, Norvento, Cobre San Rafael, Grupo Country Homes y XGAP Fitness Center.</b></p>
+    </div>
+  </div>
+</section>
+
+<section id="inversion">
+  <div class="wrap">
+    <span class="eyebrow">05 · Inversión</span>
+    <h2>Una pieza, un precio cerrado.</h2>
+    <div class="plan-unico">
+      <div class="card plan rec">
+        <span class="lbl">Drone tour</span>
+        <h3>Drone tour del Colegio Barreiro</h3>
+        <ul>
+          <li>Preparación de la ruta con el equipo directivo</li>
+          <li>Rodaje de una jornada, aéreo y en interiores con dron FPV</li>
+          <li>Montaje, color y música con licencia</li>
+          <li>Las tres versiones para web, redes y WhatsApp</li>
+          <li>Una ronda de cambios incluida</li>
+        </ul>
+        <div class="precio"><small>Precio cerrado</small><b class="grande">850 €</b> <span>+ IVA</span></div>
+      </div>
+      <div class="card plan extra">
+        <span class="lbl">Ampliación opcional</span>
+        <h3>Reportaje fotográfico de instalaciones</h3>
+        <p>30 fotografías editadas de aulas, espacios comunes y exteriores, hechas el mismo día del rodaje. Listas para la web, folletos y prensa.</p>
+        <div class="precio"><b>350 €</b> <span>+ IVA</span></div>
+      </div>
+    </div>
+    <p class="nota">Incluye desplazamiento, gestión de los permisos de vuelo y seguro de responsabilidad civil. El presupuesto cerrado se envía tras la reunión.</p>
+  </div>
+</section>
+
+<section id="llamada" class="cierre">
+  <div class="wrap">
+    <span class="eyebrow">Siguiente paso</span>
+    <h2>¿Lo vemos juntos <em>en 30 minutos?</em></h2>
+    <p class="lead">Una llamada o una reunión en el colegio para ver qué quieren destacar y cerrar la ruta. Sin compromiso.</p>
+    <p class="plazo">Para tenerlo listo mientras siguen las visitas y antes del plazo de admisión de marzo, lo ideal es <b>hablar en diciembre y rodar en enero</b>.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="mailto:hola@kulmenvisuals.com?subject=Drone%20tour%20%C2%B7%20Colegio%20Barreiro&amp;body=Hola%20Io%2C%0A%0AMe%20gustar%C3%ADa%20reservar%20una%20llamada%20de%2030%20minutos%20para%20ver%20la%20propuesta%20del%20drone%20tour.%0A%0AD%C3%ADas%20y%20horas%20que%20me%20vienen%20bien%3A%20%0ATel%C3%A9fono%20de%20contacto%3A%20%0A%0AUn%20saludo.">Reservar una llamada</a>
+    </div>
+    <p class="contacto">o escríbame por <a href="https://wa.me/34652405654?text=Hola%20Io%2C%20escribo%20del%20Colegio%20Barreiro.%20Me%20gustar%C3%ADa%20reservar%20una%20llamada%20para%20ver%20la%20propuesta%20del%20drone%20tour." target="_blank" rel="noopener">WhatsApp</a>, llame al <a href="tel:+34652405654">652 405 654</a> o escriba a <a href="mailto:hola@kulmenvisuals.com">hola@kulmenvisuals.com</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Kulmen Visuals · Pontevedra · <a href="https://kulmenvisuals.com" target="_blank" rel="noopener">kulmenvisuals.com</a></span>
+    <span>Propuesta preparada para el Colegio Barreiro, Vigo · Diciembre de 2026</span>
+  </div>
+</footer>
+<script>
+(function(){var top=document.querySelector('.top'),hero=document.querySelector('.hero');
+if(!('IntersectionObserver' in window)||!top||!hero){if(top)top.classList.remove('pre');return;}
+new IntersectionObserver(function(e){top.classList.toggle('pre',e[0].isIntersecting);},{rootMargin:'-68px 0px 0px 0px'}).observe(hero);})();
+</script>
+</body>
+</html>
